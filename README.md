@@ -174,7 +174,7 @@ What is the distribution of the three recorded sleep-disorder categories: No rec
 
 **Visualisation**
 
-![Sleep disorder distribution](images/Q01_sleep_disorder_distribution.png)
+![Sleep disorder distribution](Q01_sleep_disorder_distribution.png)
 
 ---
 
@@ -210,7 +210,7 @@ The **30–39** age group is the largest, with 142 individuals.
 
 **Visualisation**
 
-![Age group and sleep disorder analysis](images/Q02_age_group_disorder.png)
+![Age group and sleep disorder analysis](Q02_age_group_disorder.png)
 
 ---
 
@@ -240,7 +240,7 @@ Which occupations are most represented, and how do average sleep duration and sl
 
 **Visualisation**
 
-![Occupation sleep profile](images/Q03_occupation_sleep_profile.png)
+![Occupation sleep profile](Q03_occupation_sleep_profile.png)
 
 ---
 
@@ -274,7 +274,7 @@ What is the distribution of sleep duration, and how does average sleep duration 
 
 **Visualisation**
 
-![Sleep duration analysis](images/Q04_sleep_duration.png)
+![Sleep duration analysis](Q04_sleep_duration.png)
 
 ---
 
@@ -304,7 +304,7 @@ How does sleep quality vary across sleep-disorder categories, age groups and occ
 
 **Visualisation**
 
-![Sleep quality comparison](images/Q05_sleep_quality_comparison.png)
+![Sleep quality comparison](Q05_sleep_quality_comparison.png)
 
 ---
 
@@ -336,7 +336,7 @@ What is the distribution of stress levels, and how does average stress vary acro
 
 **Visualisation**
 
-![Stress analysis](images/Q06_stress_analysis.png)
+![Stress analysis](Q06_stress_analysis.png)
 
 ---
 
@@ -372,7 +372,7 @@ The correlation between physical activity and sleep quality is approximately **0
 
 **Visualisation**
 
-![Physical activity analysis](images/Q07_physical_activity.png)
+![Physical activity analysis](Q07_physical_activity.png)
 
 ---
 
@@ -402,7 +402,7 @@ What is the distribution of BMI categories, and how are sleep-disorder categorie
 
 **Visualisation**
 
-![BMI analysis](images/Q08_bmi_analysis.png)
+![BMI analysis](Q08_bmi_analysis.png)
 
 ---
 
@@ -436,7 +436,7 @@ How do systolic and diastolic blood-pressure averages compare across the recorde
 
 **Visualisation**
 
-![Blood pressure analysis](images/Q09_blood_pressure.png)
+![Blood pressure analysis](Q09_blood_pressure.png)
 
 ---
 
@@ -468,7 +468,7 @@ What are the distributions of daily steps and heart rate, and how do their avera
 
 **Visualisation**
 
-![Daily steps and heart rate analysis](images/Q10_steps_heart_rate.png)
+![Daily steps and heart rate analysis](Q10_steps_heart_rate.png)
 
 ---
 
@@ -495,7 +495,7 @@ The correlation coefficient is approximately **-0.899**, showing a strong negati
 
 **Visualisation**
 
-![Stress and sleep quality relationship](images/Q11_stress_sleep_quality.png)
+![Stress and sleep quality relationship](Q11_stress_sleep_quality.png)
 
 ---
 
@@ -528,7 +528,7 @@ Do individuals in higher physical-activity and daily-step groups show different 
 
 **Visualisation**
 
-![Activity, steps and sleep comparison](images/Q12_activity_steps_sleep.png)
+![Activity, steps and sleep comparison](Q12_activity_steps_sleep.png)
 
 ---
 
@@ -560,7 +560,7 @@ How do sleep duration, stress level, physical activity, daily steps and sleep qu
 
 **Visualisation**
 
-![Combined lifestyle profile heatmap](images/Q13_combined_lifestyle_heatmap.png)
+![Combined lifestyle profile heatmap](Q13_combined_lifestyle_heatmap.png)
 
 ---
 
@@ -591,7 +591,7 @@ Which occupations have the highest and lowest average sleep duration and sleep q
 
 **Visualisation**
 
-![Occupation and sleep patterns](images/Q14_occupation_patterns.png)
+![Occupation and sleep patterns](Q14_occupation_patterns.png)
 
 ---
 
@@ -624,7 +624,7 @@ How do systolic blood pressure, diastolic blood pressure and heart-rate distribu
 
 **Visualisation**
 
-![Blood pressure and heart-rate box plots](images/Q15_vital_measurements_boxplots.png)
+![Blood pressure and heart-rate box plots](Q15_vital_measurements_boxplots.png)
 
 ---
 
